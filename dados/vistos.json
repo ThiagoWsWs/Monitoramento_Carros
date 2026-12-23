@@ -1593,7 +1593,7 @@
 "preco": 41900.0,
 "primeiro": "2026-12-09",
 "titulo": "Renault Sandero 2014 1.6 Stepway 8V 4P",
-"ultimo": "2026-12-16"
+"ultimo": "2026-12-22"
 },
 "Chaves na Mão:9320827": {
 "preco": 34900.0,
@@ -1809,7 +1809,7 @@
 "preco": 22900.0,
 "primeiro": "2026-11-13",
 "titulo": "Ford Ka 2010 1.0 I 8V 2P",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Chaves na Mão:9346357": {
 "preco": 27900.0,
@@ -1871,6 +1871,36 @@
 "titulo": "Honda Fit 2013 1.4 Lx 8V 4P",
 "ultimo": "2026-12-22"
 },
+"Chaves na Mão:9355032": {
+"preco": 38900.0,
+"primeiro": "2026-12-22",
+"titulo": "Peugeot 308 2014 1.6 Active 16V 4P",
+"ultimo": "2026-12-22"
+},
+"Chaves na Mão:9356406": {
+"preco": 48900.0,
+"primeiro": "2026-12-22",
+"titulo": "Fiat Doblo 2013 1.8 Mpi Adventure Xingu 16V 4P",
+"ultimo": "2026-12-22"
+},
+"Chaves na Mão:9356492": {
+"preco": 31900.0,
+"primeiro": "2026-12-22",
+"titulo": "Nissan March 2012 1.0 16V 4P",
+"ultimo": "2026-12-22"
+},
+"Chaves na Mão:9357043": {
+"preco": 49900.0,
+"primeiro": "2026-12-22",
+"titulo": "Ford Fiesta 2015 1.6 Sedan Se 16V 4P",
+"ultimo": "2026-12-22"
+},
+"Chaves na Mão:9357273": {
+"preco": 49900.0,
+"primeiro": "2026-12-05",
+"titulo": "Hyundai Hb20 2016 1.0 Comfort 12V 4P",
+"ultimo": "2026-12-22"
+},
 "Mobiauto:10594701": {
 "preco": 39900.0,
 "primeiro": "2026-11-20",
@@ -1881,7 +1911,7 @@
 "preco": 28900.0,
 "primeiro": "2026-11-13",
 "titulo": "Fiat Palio ELX 1.0 (Flex) 4p",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:10778512": {
 "preco": 29900.0,
@@ -1893,13 +1923,13 @@
 "preco": 24900.0,
 "primeiro": "2026-11-13",
 "titulo": "Chevrolet Classic LS VHC E 1.0 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:10792798": {
 "preco": 28900.0,
 "primeiro": "2026-11-13",
 "titulo": "Fiat Siena Fire 1.0 8V (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:10792801": {
 "preco": 46900.0,
@@ -1923,13 +1953,13 @@
 "preco": 29900.0,
 "primeiro": "2026-11-13",
 "titulo": "Ford Fiesta Hatch Rocam Fly 1.0 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:10882811": {
 "preco": 27900.0,
 "primeiro": "2026-11-13",
 "titulo": "Chevrolet Classic LS VHC E 1.0 (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:10891292": {
 "preco": 49900.0,
@@ -2067,7 +2097,7 @@
 "preco": 40900.0,
 "primeiro": "2026-11-19",
 "titulo": "Chevrolet Vectra GT 2.0 8V (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:12316562": {
 "preco": 36900.0,
@@ -2151,13 +2181,13 @@
 "preco": 48900.0,
 "primeiro": "2026-11-24",
 "titulo": "Hyundai HB20X Style 1.6 (Aut) (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:1286579": {
 "preco": 40900.0,
 "primeiro": "2026-12-10",
 "titulo": "Chevrolet Onix 1.4 LT SPE/4",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:1286590": {
 "preco": 42900.0,
@@ -2217,7 +2247,7 @@
 "preco": 38900.0,
 "primeiro": "2026-11-19",
 "titulo": "Renault Sandero Expression 1.6 8V",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:1293082": {
 "preco": 39900.0,
@@ -2235,7 +2265,7 @@
 "preco": 44900.0,
 "primeiro": "2026-11-19",
 "titulo": "Fiat Idea Adventure 1.8 16V Dualogic (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:1293262": {
 "preco": 47900.0,
@@ -2301,7 +2331,7 @@
 "preco": 47900.0,
 "primeiro": "2026-11-19",
 "titulo": "Ford Ka Sedan SEL 1.5 16v (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:1311508": {
 "preco": 34900.0,
@@ -2331,7 +2361,7 @@
 "preco": 48900.0,
 "primeiro": "2026-11-20",
 "titulo": "Hyundai HB20X Style 1.6 (Aut) (Flex)",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:1311748": {
 "preco": 47900.0,
@@ -2343,7 +2373,7 @@
 "preco": 36900.0,
 "primeiro": "2026-11-20",
 "titulo": "Renault Sandero Authentique 1.0 12V SCe (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:1311825": {
 "preco": 43900.0,
@@ -2487,7 +2517,7 @@
 "preco": 28900.0,
 "primeiro": "2026-11-13",
 "titulo": "Renault Kwid Life 1.0 12v SCe (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:13539859": {
 "preco": 45900.0,
@@ -2925,7 +2955,7 @@
 "preco": 37990.0,
 "primeiro": "2026-11-19",
 "titulo": "Fiat Grand Siena Tetrafuel 1.4 8V",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:19330043": {
 "preco": 33900.0,
@@ -2973,7 +3003,7 @@
 "preco": 49900.0,
 "primeiro": "2026-11-19",
 "titulo": "Fiat Mobi Like 1.0 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:19565910": {
 "preco": 49800.0,
@@ -3009,7 +3039,7 @@
 "preco": 32900.0,
 "primeiro": "2026-11-13",
 "titulo": "Volkswagen Gol 1.6 (G5) (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:19957398": {
 "preco": 47900.0,
@@ -3071,6 +3101,18 @@
 "titulo": "Nissan Versa 1.6 16V SV (Flex)",
 "ultimo": "2026-12-22"
 },
+"Mobiauto:20160316": {
+"preco": 43900.0,
+"primeiro": "2026-11-19",
+"titulo": "Peugeot 208 Allure 1.5 8V (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:20160357": {
+"preco": 30900.0,
+"primeiro": "2026-12-22",
+"titulo": "Chevrolet Classic LS VHC E 1.0 (Flex)",
+"ultimo": "2026-12-22"
+},
 "Mobiauto:20238578": {
 "preco": 42900.0,
 "primeiro": "2026-11-19",
@@ -3081,6 +3123,12 @@
 "preco": 39990.0,
 "primeiro": "2026-11-19",
 "titulo": "Ford Focus Hatch GLX 1.6 16V (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:20276107": {
+"preco": 45900.0,
+"primeiro": "2026-12-22",
+"titulo": "Volkswagen Up! 1.0 12v E-Flex take up! 4p",
 "ultimo": "2026-12-22"
 },
 "Mobiauto:20387357": {
@@ -3207,13 +3255,13 @@
 "preco": 27900.0,
 "primeiro": "2026-11-13",
 "titulo": "Chevrolet Meriva Expression 1.8 (Flex) (easytronic)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:21258595": {
 "preco": 33900.0,
 "primeiro": "2026-11-13",
 "titulo": "Ford Fiesta Hatch 1.6",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:21285296": {
 "preco": 37990.0,
@@ -3244,6 +3292,36 @@
 "primeiro": "2026-11-13",
 "titulo": "Fiat Uno Mille Fire Economy 1.0 (Flex) 2p",
 "ultimo": "2026-11-22"
+},
+"Mobiauto:21446648": {
+"preco": 49900.0,
+"primeiro": "2026-12-22",
+"titulo": "Chevrolet Onix 1.0 Joy SPE/4",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:21446712": {
+"preco": 49900.0,
+"primeiro": "2026-12-22",
+"titulo": "Chevrolet Onix 1.0 Joy SPE/4",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:21446772": {
+"preco": 41900.0,
+"primeiro": "2026-12-22",
+"titulo": "Fiat Palio Attractive 1.0 Evo (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:21446858": {
+"preco": 46900.0,
+"primeiro": "2026-12-22",
+"titulo": "Renault Sandero Expression 1.6 16V SCe (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:21447513": {
+"preco": 45900.0,
+"primeiro": "2026-12-22",
+"titulo": "Nissan Grand Livina SL 1.8 16V Flex Fuel Aut.",
+"ultimo": "2026-12-22"
 },
 "Mobiauto:21455168": {
 "preco": 28900.0,
@@ -3429,7 +3507,7 @@
 "preco": 31900.0,
 "primeiro": "2026-12-09",
 "titulo": "Chevrolet Prisma Maxx/ LT 1.4 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:22558805": {
 "preco": 41900.0,
@@ -3537,7 +3615,7 @@
 "preco": 34900.0,
 "primeiro": "2026-11-13",
 "titulo": "Chevrolet Corsa Hatch Maxx 1.4 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:22684412": {
 "preco": 31900.0,
@@ -3699,7 +3777,7 @@
 "preco": 49900.0,
 "primeiro": "2026-11-19",
 "titulo": "Volvo S60 T5 2.0 240cv 4p",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:23088000": {
 "preco": 33900.0,
@@ -3795,7 +3873,7 @@
 "preco": 35900.0,
 "primeiro": "2026-11-19",
 "titulo": "Ford Ka SE Plus 1.0 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:23173498": {
 "preco": 32900.0,
@@ -3807,7 +3885,7 @@
 "preco": 35900.0,
 "primeiro": "2026-11-19",
 "titulo": "Ford Fiesta Hatch SE Rocam 1.6 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:23184284": {
 "preco": 39900.0,
@@ -3999,7 +4077,7 @@
 "preco": 37900.0,
 "primeiro": "2026-11-19",
 "titulo": "Chevrolet Agile LTZ 1.4 8V (Flex)",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:23766240": {
 "preco": 45900.0,
@@ -4065,7 +4143,7 @@
 "preco": 41900.0,
 "primeiro": "2026-11-19",
 "titulo": "Nissan Livina X-Gear SL 1.6 16V (flex)",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:27900995": {
 "preco": 32990.0,
@@ -4185,7 +4263,7 @@
 "preco": 39900.0,
 "primeiro": "2026-11-19",
 "titulo": "Chevrolet Astra Sedan Advantage 2.0 (Flex)",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:28150848": {
 "preco": 35900.0,
@@ -4257,7 +4335,7 @@
 "preco": 45900.0,
 "primeiro": "2026-11-19",
 "titulo": "Chevrolet Onix 1.4 LT SPE/4",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:28220798": {
 "preco": 49900.0,
@@ -4407,7 +4485,7 @@
 "preco": 47900.0,
 "primeiro": "2026-11-19",
 "titulo": "Volkswagen Kombi Standard 1.4 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:28577321": {
 "preco": 39900.0,
@@ -4641,7 +4719,7 @@
 "preco": 34900.0,
 "primeiro": "2026-11-13",
 "titulo": "Chevrolet Corsa Hatch Maxx 1.4 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:29284474": {
 "preco": 29900.0,
@@ -4665,7 +4743,7 @@
 "preco": 34900.0,
 "primeiro": "2026-11-13",
 "titulo": "Citroën C4 Pallas GLX 2.0 16V (flex) (aut)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:29345759": {
 "preco": 35800.0,
@@ -4684,6 +4762,18 @@
 "primeiro": "2026-11-13",
 "titulo": "Fiat Idea Attractive 1.4 8V (Flex)",
 "ultimo": "2026-12-09"
+},
+"Mobiauto:29349633": {
+"preco": 47900.0,
+"primeiro": "2026-12-22",
+"titulo": "Hyundai Tucson GLS 2.0 16V (aut)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:29352070": {
+"preco": 44900.0,
+"primeiro": "2026-12-22",
+"titulo": "Fiat Mobi Like 1.0",
+"ultimo": "2026-12-22"
 },
 "Mobiauto:29355763": {
 "preco": 45900.0,
@@ -4791,7 +4881,7 @@
 "preco": 34900.0,
 "primeiro": "2026-11-13",
 "titulo": "Honda Fit New  DX 1.4 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:29543845": {
 "preco": 32900.0,
@@ -4815,13 +4905,13 @@
 "preco": 49990.0,
 "primeiro": "2026-11-19",
 "titulo": "Toyota Etios Sedan XS 1.5 (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:29606937": {
 "preco": 33900.0,
 "primeiro": "2026-11-13",
 "titulo": "Chevrolet Meriva Joy 1.4 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:29608534": {
 "preco": 32900.0,
@@ -4863,7 +4953,7 @@
 "preco": 38990.0,
 "primeiro": "2026-11-19",
 "titulo": "Citroën C3 Exclusive 1.6 VTI 120 (Flex) (Aut)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:29644498": {
 "preco": 43990.0,
@@ -4947,13 +5037,13 @@
 "preco": 36900.0,
 "primeiro": "2026-11-19",
 "titulo": "Ford Fiesta Hatch SE 1.0 RoCam (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:29949471": {
 "preco": 39900.0,
 "primeiro": "2026-11-19",
 "titulo": "Volkswagen Fox 1.0 TEC (Flex) 4p",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:29957730": {
 "preco": 43900.0,
@@ -5037,7 +5127,7 @@
 "preco": 40900.0,
 "primeiro": "2026-11-19",
 "titulo": "Volkswagen Fox 1.0 VHT (Flex) 4p",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:30246916": {
 "preco": 41900.0,
@@ -5139,7 +5229,7 @@
 "preco": 32990.0,
 "primeiro": "2026-11-13",
 "titulo": "Chevrolet Prisma Maxx 1.4 (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:30511942": {
 "preco": 39900.0,
@@ -5211,7 +5301,7 @@
 "preco": 34900.0,
 "primeiro": "2026-12-17",
 "titulo": "Chevrolet Agile LTZ 1.4 8V (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:30590759": {
 "preco": 45900.0,
@@ -5289,7 +5379,7 @@
 "preco": 43900.0,
 "primeiro": "2026-11-19",
 "titulo": "Renault Kwid Zen 1.0 12v SCe (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:30803463": {
 "preco": 48900.0,
@@ -5481,13 +5571,13 @@
 "preco": 36900.0,
 "primeiro": "2026-11-19",
 "titulo": "Renault Megane Grand Tour Mégane Grand Tour Dynamique 1.6 16V (flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31103105": {
 "preco": 33900.0,
 "primeiro": "2026-11-13",
 "titulo": "Volkswagen SpaceFox Sportline 1.6 8V (Flex)",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31106958": {
 "preco": 34900.0,
@@ -5583,7 +5673,7 @@
 "preco": 41990.0,
 "primeiro": "2026-11-20",
 "titulo": "Renault Kwid Zen 1.0 12v SCe (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31217136": {
 "preco": 41990.0,
@@ -5667,7 +5757,7 @@
 "preco": 29900.0,
 "primeiro": "2026-11-13",
 "titulo": "Renault Clio Hi-Flex 1.0 16V 3p",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31324531": {
 "preco": 38900.0,
@@ -5727,7 +5817,7 @@
 "preco": 45900.0,
 "primeiro": "2026-11-20",
 "titulo": "Volkswagen Fox 1.6 VHT (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31352673": {
 "preco": 49990.0,
@@ -5757,7 +5847,7 @@
 "preco": 38900.0,
 "primeiro": "2026-11-19",
 "titulo": "Renault Kangoo Express 1.6 16V (Flex)",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31356187": {
 "preco": 45900.0,
@@ -5847,7 +5937,7 @@
 "preco": 43900.0,
 "primeiro": "2026-11-19",
 "titulo": "Chevrolet Onix 1.4 LT SPE/4",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31412561": {
 "preco": 41990.0,
@@ -5919,7 +6009,7 @@
 "preco": 34900.0,
 "primeiro": "2026-11-13",
 "titulo": "Volkswagen Fox 1.0 VHT (Flex) 4p",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31518413": {
 "preco": 28900.0,
@@ -5949,7 +6039,7 @@
 "preco": 44990.0,
 "primeiro": "2026-11-20",
 "titulo": "Chevrolet Spin LS 5S 1.8 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31550053": {
 "preco": 46900.0,
@@ -5961,7 +6051,7 @@
 "preco": 48900.0,
 "primeiro": "2026-11-19",
 "titulo": "Hyundai HB20 1.0 Comfort blueMedia (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31579321": {
 "preco": 32900.0,
@@ -5985,7 +6075,7 @@
 "preco": 35900.0,
 "primeiro": "2026-11-19",
 "titulo": "Fiat Palio Fire 1.0 8V (Flex) 4p",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31582006": {
 "preco": 33900.0,
@@ -6027,7 +6117,7 @@
 "preco": 41900.0,
 "primeiro": "2026-11-19",
 "titulo": "Volkswagen Polo Hatch 1.6 VHT Total Flex",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31690608": {
 "preco": 39990.0,
@@ -6069,13 +6159,13 @@
 "preco": 42900.0,
 "primeiro": "2026-11-19",
 "titulo": "Chevrolet Onix 1.0 LT SPE/4",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31697277": {
 "preco": 29900.0,
 "primeiro": "2026-11-14",
 "titulo": "Volkswagen Gol Seleção 1.0 (G5) (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31697545": {
 "preco": 39900.0,
@@ -6153,7 +6243,7 @@
 "preco": 46990.0,
 "primeiro": "2026-11-19",
 "titulo": "Volkswagen Gol 1.6 VHT City I-Motion (Flex) 4p",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31764953": {
 "preco": 49990.0,
@@ -6405,7 +6495,7 @@
 "preco": 31900.0,
 "primeiro": "2026-11-13",
 "titulo": "Citroën C3 Exclusive 1.6 16V (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:31975762": {
 "preco": 39990.0,
@@ -6495,7 +6585,7 @@
 "preco": 38900.0,
 "primeiro": "2026-11-19",
 "titulo": "Fiat Palio Attractive 1.4 8V (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32012268": {
 "preco": 47900.0,
@@ -6669,7 +6759,7 @@
 "preco": 40900.0,
 "primeiro": "2026-11-19",
 "titulo": "Volkswagen Gol 1.6 VHT (Flex) 2p",
-"ultimo": "2026-11-30"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32174888": {
 "preco": 45900.0,
@@ -6735,7 +6825,7 @@
 "preco": 43990.0,
 "primeiro": "2026-11-19",
 "titulo": "Renault Kwid Zen 1.0 12v SCe (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32208001": {
 "preco": 34900.0,
@@ -6753,7 +6843,7 @@
 "preco": 33900.0,
 "primeiro": "2026-12-18",
 "titulo": "Peugeot 208 Allure 1.5 8V (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32209841": {
 "preco": 43990.0,
@@ -6777,7 +6867,7 @@
 "preco": 49900.0,
 "primeiro": "2026-11-19",
 "titulo": "Hyundai HB20 1.0 Comfort Plus (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32211668": {
 "preco": 38900.0,
@@ -6789,7 +6879,7 @@
 "preco": 31900.0,
 "primeiro": "2026-11-13",
 "titulo": "Ford Fiesta Hatch S Rocam 1.0 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32225704": {
 "preco": 33900.0,
@@ -6861,7 +6951,7 @@
 "preco": 43990.0,
 "primeiro": "2026-11-19",
 "titulo": "Renault Kwid Zen 1.0 12v SCe (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32320048": {
 "preco": 38990.0,
@@ -6891,7 +6981,7 @@
 "preco": 40900.0,
 "primeiro": "2026-11-19",
 "titulo": "Ford Ka SE 1.0 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32333907": {
 "preco": 49900.0,
@@ -7011,13 +7101,13 @@
 "preco": 39900.0,
 "primeiro": "2026-11-19",
 "titulo": "Peugeot 208 Active 1.5 8V (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32450962": {
 "preco": 34900.0,
 "primeiro": "2026-11-13",
 "titulo": "Chevrolet Corsa Hatch Maxx 1.4 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32451440": {
 "preco": 29900.0,
@@ -7029,7 +7119,7 @@
 "preco": 43990.0,
 "primeiro": "2026-11-20",
 "titulo": "Volkswagen CrossFox I-Motion 1.6 VHT (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32459675": {
 "preco": 49990.0,
@@ -7143,7 +7233,7 @@
 "preco": 39990.0,
 "primeiro": "2026-11-19",
 "titulo": "Renault Kwid Zen 1.0 12v SCe (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32539245": {
 "preco": 39900.0,
@@ -7197,7 +7287,7 @@
 "preco": 35900.0,
 "primeiro": "2026-11-19",
 "titulo": "Fiat Palio Sporting 1.6 16V (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32589191": {
 "preco": 32900.0,
@@ -7257,13 +7347,13 @@
 "preco": 31900.0,
 "primeiro": "2026-11-13",
 "titulo": "Peugeot 207 Hatch Active 1.4 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32729272": {
 "preco": 31900.0,
 "primeiro": "2026-11-13",
 "titulo": "Peugeot 207 SW XR 1.4 8V (flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32734625": {
 "preco": 49900.0,
@@ -7311,7 +7401,7 @@
 "preco": 41990.0,
 "primeiro": "2026-11-19",
 "titulo": "Renault Kwid Zen 1.0 12v SCe (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32779996": {
 "preco": 45900.0,
@@ -7359,7 +7449,7 @@
 "preco": 41900.0,
 "primeiro": "2026-11-19",
 "titulo": "Volkswagen Polo SPORTLINE I MOTION",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32811582": {
 "preco": 36900.0,
@@ -7425,7 +7515,7 @@
 "preco": 26900.0,
 "primeiro": "2026-11-13",
 "titulo": "Renault Clio Authentique 1.0 16V (Flex) 2p",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32840816": {
 "preco": 37900.0,
@@ -7461,7 +7551,7 @@
 "preco": 43900.0,
 "primeiro": "2026-11-19",
 "titulo": "Ford Ka 1.0 SE (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32876605": {
 "preco": 37900.0,
@@ -7551,7 +7641,7 @@
 "preco": 49990.0,
 "primeiro": "2026-11-20",
 "titulo": "Renault Duster 1.6 16V Dynamique (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32955022": {
 "preco": 46900.0,
@@ -7563,7 +7653,7 @@
 "preco": 24900.0,
 "primeiro": "2026-11-13",
 "titulo": "Peugeot 207 Hatch XR 1.4 8V (flex) 2p",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:32955942": {
 "preco": 40900.0,
@@ -7755,7 +7845,7 @@
 "preco": 45900.0,
 "primeiro": "2026-11-19",
 "titulo": "Hyundai Tucson GL 2.0 16V",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33048144": {
 "preco": 46900.0,
@@ -7869,7 +7959,7 @@
 "preco": 44900.0,
 "primeiro": "2026-11-19",
 "titulo": "Toyota Etios XS 1.3 (Flex)",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33101230": {
 "preco": 49990.0,
@@ -7905,7 +7995,7 @@
 "preco": 45990.0,
 "primeiro": "2026-11-19",
 "titulo": "Renault Sandero Zen 1.0 12V SCe (Flex)",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33113554": {
 "preco": 45900.0,
@@ -8145,7 +8235,7 @@
 "preco": 38900.0,
 "primeiro": "2026-11-19",
 "titulo": "Nissan Livina S 1.8 16V (flex) (aut)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33186812": {
 "preco": 36900.0,
@@ -8232,7 +8322,7 @@
 "ultimo": "2026-12-22"
 },
 "Mobiauto:33268702": {
-"preco": 38900.0,
+"preco": 39900.0,
 "primeiro": "2026-11-19",
 "titulo": "Chevrolet Agile LTZ 1.4 8V (Flex)",
 "ultimo": "2026-12-22"
@@ -8271,7 +8361,7 @@
 "preco": 49900.0,
 "primeiro": "2026-11-19",
 "titulo": "Renault Kwid Zen 1.0 12v SCe (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33300341": {
 "preco": 44900.0,
@@ -8385,7 +8475,7 @@
 "preco": 46990.0,
 "primeiro": "2026-11-19",
 "titulo": "Volkswagen Voyage 1.0 TEC Trendline",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33332025": {
 "preco": 37900.0,
@@ -8469,7 +8559,7 @@
 "preco": 29900.0,
 "primeiro": "2026-11-13",
 "titulo": "Citroën C3 Exclusive 1.4 8V (flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33368557": {
 "preco": 44900.0,
@@ -8661,7 +8751,7 @@
 "preco": 49990.0,
 "primeiro": "2026-11-19",
 "titulo": "Volkswagen Saveiro 1.6 (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33459806": {
 "preco": 44990.0,
@@ -8829,7 +8919,7 @@
 "preco": 39990.0,
 "primeiro": "2026-11-19",
 "titulo": "Renault Kwid Zen 1.0 12v SCe (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33492713": {
 "preco": 41990.0,
@@ -9267,7 +9357,7 @@
 "preco": 28900.0,
 "primeiro": "2026-11-13",
 "titulo": "Chevrolet Celta LT 1.0 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33633346": {
 "preco": 39900.0,
@@ -9639,7 +9729,7 @@
 "preco": 49900.0,
 "primeiro": "2026-11-20",
 "titulo": "Fiat Mobi Like 1.0 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33699481": {
 "preco": 34990.0,
@@ -10317,19 +10407,19 @@
 "preco": 44900.0,
 "primeiro": "2026-11-19",
 "titulo": "Chevrolet Vectra Elegance 2.0 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33760150": {
 "preco": 39900.0,
 "primeiro": "2026-11-19",
 "titulo": "Citroën C4 GLX 2.0 (aut) (flex)",
-"ultimo": "2026-11-30"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33760169": {
 "preco": 48900.0,
 "primeiro": "2026-11-19",
 "titulo": "Volkswagen Fox Trendline 1.0 TEC (Flex)",
-"ultimo": "2026-11-30"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33760787": {
 "preco": 45800.0,
@@ -10404,7 +10494,7 @@
 "ultimo": "2026-12-22"
 },
 "Mobiauto:33777509": {
-"preco": 27900.0,
+"preco": 31900.0,
 "primeiro": "2026-11-13",
 "titulo": "Volkswagen Voyage 1.0 TEC Trendline",
 "ultimo": "2026-12-22"
@@ -10449,7 +10539,7 @@
 "preco": 29900.0,
 "primeiro": "2026-11-13",
 "titulo": "Renault Sandero Expression 1.0 16V (flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33783499": {
 "preco": 42990.0,
@@ -10653,7 +10743,7 @@
 "preco": 46990.0,
 "primeiro": "2026-11-19",
 "titulo": "Chevrolet Onix 1.0 Joy SPE/4",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33807847": {
 "preco": 38900.0,
@@ -10887,7 +10977,7 @@
 "preco": 24900.0,
 "primeiro": "2026-11-13",
 "titulo": "Peugeot 207 Hatch XR 1.4 8V (flex) 4p",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33835929": {
 "preco": 39990.0,
@@ -10899,7 +10989,7 @@
 "preco": 46900.0,
 "primeiro": "2026-11-19",
 "titulo": "Volkswagen Gol 1.0 12v (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33837596": {
 "preco": 49990.0,
@@ -10995,7 +11085,7 @@
 "preco": 49900.0,
 "primeiro": "2026-11-19",
 "titulo": "Chevrolet Prisma 1.4 LTZ SPE/4",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33855224": {
 "preco": 39900.0,
@@ -11313,7 +11403,7 @@
 "preco": 45900.0,
 "primeiro": "2026-11-19",
 "titulo": "Volkswagen Bora 2.0 Flex 8v Mec.",
-"ultimo": "2026-12-17"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33926425": {
 "preco": 29900.0,
@@ -11595,13 +11685,13 @@
 "preco": 43900.0,
 "primeiro": "2026-11-19",
 "titulo": "Volkswagen Fox 1.6 VHT (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33974849": {
 "preco": 49900.0,
 "primeiro": "2026-11-19",
 "titulo": "Chevrolet Onix 1.0 Joy SPE/4",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33975415": {
 "preco": 41900.0,
@@ -11739,7 +11829,7 @@
 "preco": 47900.0,
 "primeiro": "2026-11-20",
 "titulo": "Kia Soul 1.6 16V (aut.) U.163",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:33996046": {
 "preco": 39900.0,
@@ -11853,7 +11943,7 @@
 "preco": 29990.0,
 "primeiro": "2026-11-21",
 "titulo": "Volkswagen Voyage 1.0 Total Flex",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34015034": {
 "preco": 33990.0,
@@ -11967,7 +12057,7 @@
 "preco": 49900.0,
 "primeiro": "2026-11-19",
 "titulo": "Ford Ka 1.0 SE (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34043596": {
 "preco": 49900.0,
@@ -12201,7 +12291,7 @@
 "preco": 39900.0,
 "primeiro": "2026-11-25",
 "titulo": "Hyundai i30 CW 2.0i GLS",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34078250": {
 "preco": 47900.0,
@@ -12369,7 +12459,7 @@
 "preco": 44900.0,
 "primeiro": "2026-11-26",
 "titulo": "Chevrolet Montana LS 1.4 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34099881": {
 "preco": 44900.0,
@@ -12405,7 +12495,7 @@
 "preco": 49990.0,
 "primeiro": "2026-11-26",
 "titulo": "Fiat Mobi Like 1.0",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34100850": {
 "preco": 24900.0,
@@ -12441,7 +12531,7 @@
 "preco": 28900.0,
 "primeiro": "2026-11-26",
 "titulo": "Land Rover Freelander 2 S Sport 4x4 3.2 24V (aut)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34101098": {
 "preco": 37900.0,
@@ -12513,7 +12603,7 @@
 "preco": 36900.0,
 "primeiro": "2026-11-27",
 "titulo": "Fiat Palio Fire 1.0 8V (Flex) 4p",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34117671": {
 "preco": 34990.0,
@@ -12651,7 +12741,7 @@
 "preco": 32900.0,
 "primeiro": "2026-12-02",
 "titulo": "Volkswagen SpaceFox Plus 1.6 8V (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34128414": {
 "preco": 36900.0,
@@ -12747,7 +12837,7 @@
 "preco": 35900.0,
 "primeiro": "2026-11-28",
 "titulo": "Volkswagen SpaceFox Plus 1.6 8V (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34142017": {
 "preco": 41900.0,
@@ -12759,7 +12849,7 @@
 "preco": 49900.0,
 "primeiro": "2026-12-11",
 "titulo": "Volkswagen Up! 1.0 12v TSI E-Flex Move",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34142229": {
 "preco": 30990.0,
@@ -12903,7 +12993,7 @@
 "preco": 39980.0,
 "primeiro": "2026-11-28",
 "titulo": "Volkswagen Polo Sedan 1.6 8V (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34151293": {
 "preco": 39887.0,
@@ -12981,7 +13071,7 @@
 "preco": 34900.0,
 "primeiro": "2026-11-30",
 "titulo": "Citroën C4 Tendance 2.0 Flex 16V 5p Aut.",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34163501": {
 "preco": 33000.0,
@@ -12999,7 +13089,7 @@
 "preco": 46900.0,
 "primeiro": "2026-11-30",
 "titulo": "Hyundai HB20 1.0 Comfort (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34166200": {
 "preco": 42990.0,
@@ -13035,7 +13125,7 @@
 "preco": 43990.0,
 "primeiro": "2026-12-01",
 "titulo": "Fiat Mobi Like 1.0 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34168506": {
 "preco": 41990.0,
@@ -13143,7 +13233,7 @@
 "preco": 49800.0,
 "primeiro": "2026-11-19",
 "titulo": "Hyundai HB20 1.0 Unique (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34178214": {
 "preco": 33900.0,
@@ -13161,7 +13251,7 @@
 "preco": 44900.0,
 "primeiro": "2026-12-01",
 "titulo": "Fiat Strada Adventure 1.8 16V (Flex) (Cabine Estendida)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34183399": {
 "preco": 35900.0,
@@ -13521,7 +13611,7 @@
 "preco": 48900.0,
 "primeiro": "2026-12-04",
 "titulo": "Ford Ka Sedan SEL 1.5 16v (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34208790": {
 "preco": 49900.0,
@@ -13557,7 +13647,7 @@
 "preco": 47900.0,
 "primeiro": "2026-12-03",
 "titulo": "Toyota Corolla Sedan XLi 1.8 16V (flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34209257": {
 "preco": 43900.0,
@@ -13659,13 +13749,13 @@
 "preco": 28900.0,
 "primeiro": "2026-12-11",
 "titulo": "Chevrolet Corsa Hatch Maxx 1.4 (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34214487": {
 "preco": 22900.0,
 "primeiro": "2026-12-04",
 "titulo": "Peugeot 207 XR 1.4 (10 ANOS BRASIL)(Flex) 2p",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34214754": {
 "preco": 44980.0,
@@ -13767,7 +13857,7 @@
 "preco": 41900.0,
 "primeiro": "2026-12-03",
 "titulo": "Fiat Grand Siena Essence 1.6 16V (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34221760": {
 "preco": 44900.0,
@@ -13791,7 +13881,7 @@
 "preco": 36900.0,
 "primeiro": "2026-11-19",
 "titulo": "Ford Fiesta Hatch 1.6",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34224006": {
 "preco": 41900.0,
@@ -13917,7 +14007,7 @@
 "preco": 38900.0,
 "primeiro": "2026-12-07",
 "titulo": "Mitsubishi Pajero TR4 2.0 16V 4x2 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34237740": {
 "preco": 45900.0,
@@ -13995,7 +14085,7 @@
 "preco": 39900.0,
 "primeiro": "2026-12-07",
 "titulo": "Volkswagen SpaceFox 1.6 8V Trend (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34245742": {
 "preco": 38900.0,
@@ -14091,7 +14181,7 @@
 "preco": 48900.0,
 "primeiro": "2026-12-08",
 "titulo": "Toyota Etios XS 1.5 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34259157": {
 "preco": 39887.0,
@@ -14115,13 +14205,13 @@
 "preco": 48900.0,
 "primeiro": "2026-12-09",
 "titulo": "Chevrolet Cobalt LTZ 1.8 8V (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34261754": {
 "preco": 47900.0,
 "primeiro": "2026-12-09",
 "titulo": "Ford Focus Hatch GLX 1.6 16V (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34261832": {
 "preco": 47900.0,
@@ -14223,7 +14313,7 @@
 "preco": 39900.0,
 "primeiro": "2026-12-11",
 "titulo": "Chevrolet Agile LTZ 1.4 8V (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34268099": {
 "preco": 49900.0,
@@ -14409,7 +14499,7 @@
 "preco": 43900.0,
 "primeiro": "2026-12-11",
 "titulo": "Citroën C3 Attraction 1.5 8V (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34290657": {
 "preco": 48900.0,
@@ -14481,7 +14571,7 @@
 "preco": 32900.0,
 "primeiro": "2026-12-11",
 "titulo": "Volkswagen Up! 1.0 12v E-Flex move up! I-Motion",
-"ultimo": "2026-12-18"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34297362": {
 "preco": 49887.0,
@@ -14545,9 +14635,9 @@
 },
 "Mobiauto:34303634": {
 "preco": 48900.0,
-"primeiro": "2026-12-12",
+"primeiro": "2026-11-20",
 "titulo": "Peugeot 208 Allure 1.2 12V (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34304112": {
 "preco": 41900.0,
@@ -14637,7 +14727,7 @@
 "preco": 45900.0,
 "primeiro": "2026-12-12",
 "titulo": "Volkswagen Gol 1.0 TEC Special (Flex) 4p",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34314060": {
 "preco": 42900.0,
@@ -14763,7 +14853,7 @@
 "preco": 32900.0,
 "primeiro": "2026-12-16",
 "titulo": "Renault Sandero Expression 1.6 8V (flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34332467": {
 "preco": 39990.0,
@@ -14787,7 +14877,7 @@
 "preco": 39990.0,
 "primeiro": "2026-12-16",
 "titulo": "Renault Kwid Zen 1.0 12v SCe (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34337369": {
 "preco": 43900.0,
@@ -14901,7 +14991,7 @@
 "preco": 43900.0,
 "primeiro": "2026-12-16",
 "titulo": "Ford Ka 1.5 SE Plus (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34349745": {
 "preco": 39900.0,
@@ -15003,7 +15093,7 @@
 "preco": 32900.0,
 "primeiro": "2026-12-16",
 "titulo": "Chevrolet Classic LS VHC E 1.0 (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34357519": {
 "preco": 39900.0,
@@ -15231,7 +15321,7 @@
 "preco": 49900.0,
 "primeiro": "2026-12-17",
 "titulo": "Chevrolet Onix 1.4 LT SPE/4",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34370171": {
 "preco": 44900.0,
@@ -15243,7 +15333,7 @@
 "preco": 45900.0,
 "primeiro": "2026-12-17",
 "titulo": "Volkswagen Gol 1.0 MPI Trendline 12V 5p (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34371685": {
 "preco": 49900.0,
@@ -15363,7 +15453,7 @@
 "preco": 35900.0,
 "primeiro": "2026-12-17",
 "titulo": "Fiat Uno Way 1.0 Firefly (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34379682": {
 "preco": 49900.0,
@@ -15441,7 +15531,7 @@
 "preco": 49900.0,
 "primeiro": "2026-12-18",
 "titulo": "Ford Ka 1.0 SE Plus (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34386151": {
 "preco": 39990.0,
@@ -15483,7 +15573,7 @@
 "preco": 48990.0,
 "primeiro": "2026-12-17",
 "titulo": "Hyundai HB20 1.0 Sense (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:34389596": {
 "preco": 42900.0,
@@ -15612,7 +15702,7 @@
 "ultimo": "2026-12-22"
 },
 "Mobiauto:34408388": {
-"preco": 43990.0,
+"preco": 41990.0,
 "primeiro": "2026-12-22",
 "titulo": "Renault Kwid Zen 1.0 12v SCe (Flex)",
 "ultimo": "2026-12-22"
@@ -15647,6 +15737,12 @@
 "titulo": "Ford EcoSport Ecosport Freestyle 1.6 (Flex)",
 "ultimo": "2026-12-22"
 },
+"Mobiauto:34414544": {
+"preco": 23900.0,
+"primeiro": "2026-12-22",
+"titulo": "Citroën C3 Picasso GLX 1.6 16V (Flex)",
+"ultimo": "2026-12-22"
+},
 "Mobiauto:34414581": {
 "preco": 33900.0,
 "primeiro": "2026-12-22",
@@ -15669,6 +15765,12 @@
 "preco": 43990.0,
 "primeiro": "2026-11-19",
 "titulo": "Kia Cerato 1.6 16V",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34416489": {
+"preco": 24900.0,
+"primeiro": "2026-12-22",
+"titulo": "Ford Ka Ka 1.0 Fly (Flex)",
 "ultimo": "2026-12-22"
 },
 "Mobiauto:34416860": {
@@ -15699,6 +15801,138 @@
 "preco": 31800.0,
 "primeiro": "2026-12-22",
 "titulo": "Chevrolet Celta LT 1.0 (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34421735": {
+"preco": 33900.0,
+"primeiro": "2026-12-22",
+"titulo": "Volkswagen Voyage 1.0 Total Flex",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34422103": {
+"preco": 44900.0,
+"primeiro": "2026-12-22",
+"titulo": "Hyundai HB20 1.0 Comfort (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34422376": {
+"preco": 36900.0,
+"primeiro": "2026-12-22",
+"titulo": "Volkswagen Gol 1.0 Mi Total Flex 8V 4p",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34422688": {
+"preco": 47900.0,
+"primeiro": "2026-12-22",
+"titulo": "Renault Sandero Stepway 1.6 16V SCe (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34424245": {
+"preco": 25900.0,
+"primeiro": "2026-12-22",
+"titulo": "Nissan Tiida Sedan 1.8 16V (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34425669": {
+"preco": 43900.0,
+"primeiro": "2026-12-22",
+"titulo": "Toyota Etios Sedan XLS 1.5 (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34425897": {
+"preco": 39900.0,
+"primeiro": "2026-12-22",
+"titulo": "Citroën Aircross GLX 1.6 16V (flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34425996": {
+"preco": 49900.0,
+"primeiro": "2026-12-22",
+"titulo": "Hyundai HB20 1.0 Comfort Style (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34426269": {
+"preco": 41990.0,
+"primeiro": "2026-12-22",
+"titulo": "Renault Kwid Zen 1.0 12v SCe (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34426303": {
+"preco": 36900.0,
+"primeiro": "2026-12-22",
+"titulo": "Volkswagen Gol Power 1.6 I-Motion (G5) (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34429270": {
+"preco": 37887.0,
+"primeiro": "2026-12-22",
+"titulo": "Ford Ka 1.0 SE (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34429454": {
+"preco": 37887.0,
+"primeiro": "2026-12-22",
+"titulo": "Volkswagen Fox 1.0 TEC (Flex) 4p",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34429671": {
+"preco": 48887.0,
+"primeiro": "2026-12-22",
+"titulo": "Ford Focus Sedan SE 2.0 PowerShift",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34430236": {
+"preco": 35900.0,
+"primeiro": "2026-12-22",
+"titulo": "Chevrolet Celta LT 1.0 (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34431497": {
+"preco": 42900.0,
+"primeiro": "2026-12-22",
+"titulo": "Volkswagen Gol 1.0 MPI Trendline 12V 5p (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34431911": {
+"preco": 49900.0,
+"primeiro": "2026-12-22",
+"titulo": "Ford New Fiesta Sedan 1.6 SE PowerShift (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34432993": {
+"preco": 22900.0,
+"primeiro": "2026-12-02",
+"titulo": "Chevrolet Classic LS VHC E 1.0 (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34432995": {
+"preco": 49900.0,
+"primeiro": "2026-11-27",
+"titulo": "Ford New Fiesta Hatch New Fiesta S 1.5 16V",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34433001": {
+"preco": 49900.0,
+"primeiro": "2026-12-19",
+"titulo": "Hyundai i30 GLS 2.0 16V (aut)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34433002": {
+"preco": 44900.0,
+"primeiro": "2026-12-20",
+"titulo": "Hyundai HB20 1.0 Comfort (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34433010": {
+"preco": 41900.0,
+"primeiro": "2026-11-19",
+"titulo": "Ford Ka SE 1.0 (Flex)",
+"ultimo": "2026-12-22"
+},
+"Mobiauto:34433011": {
+"preco": 49900.0,
+"primeiro": "2026-12-22",
+"titulo": "Hyundai HB20 1.0 Comfort (Flex)",
 "ultimo": "2026-12-22"
 },
 "Mobiauto:4080055": {
@@ -15735,7 +15969,7 @@
 "preco": 41900.0,
 "primeiro": "2026-11-19",
 "titulo": "Renault Sandero Authentique 1.0 12V SCe (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:4136953": {
 "preco": 33900.0,
@@ -15867,7 +16101,7 @@
 "preco": 33900.0,
 "primeiro": "2026-11-13",
 "titulo": "Renault Sandero Authentique 1.0 16V (flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:5397072": {
 "preco": 48900.0,
@@ -16005,7 +16239,7 @@
 "preco": 44900.0,
 "primeiro": "2026-11-19",
 "titulo": "Volkswagen Voyage 1.6 VHT (Flex)",
-"ultimo": "2026-12-19"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:5854210": {
 "preco": 45900.0,
@@ -16017,7 +16251,7 @@
 "preco": 32800.0,
 "primeiro": "2026-11-13",
 "titulo": "Ford Fiesta Hatch S Plus 1.0 RoCam (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:5879550": {
 "preco": 22900.0,
@@ -16071,7 +16305,7 @@
 "preco": 45900.0,
 "primeiro": "2026-11-19",
 "titulo": "Citroën C3 Tendance 1.5 8V (Flex)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:5966237": {
 "preco": 49900.0,
@@ -16179,7 +16413,7 @@
 "preco": 38900.0,
 "primeiro": "2026-12-02",
 "titulo": "Renault Logan Dynamique 1.6 8V Easy-r (Aut)",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:8791478": {
 "preco": 47900.0,
@@ -16281,7 +16515,7 @@
 "preco": 47900.0,
 "primeiro": "2026-11-24",
 "titulo": "Chevrolet Prisma 1.0 LT SPE/4",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:9696366": {
 "preco": 41900.0,
@@ -16299,7 +16533,7 @@
 "preco": 24900.0,
 "primeiro": "2026-11-13",
 "titulo": "Peugeot 207 Hatch XR 1.4 8V (flex) 2p",
-"ultimo": "2026-12-20"
+"ultimo": "2026-12-22"
 },
 "Mobiauto:9696408": {
 "preco": 34900.0,
@@ -16558,6 +16792,12 @@
 "primeiro": "2026-12-03",
 "titulo": "Ford Focus 2.0 Ha 16v4p Automático",
 "ultimo": "2026-12-14"
+},
+"NaPista:02704442-1403-4aaa-a44a-0172d1adf416": {
+"preco": 31900.0,
+"primeiro": "2026-12-22",
+"titulo": "Renault Clio 1.0 16v Hi Power Expression",
+"ultimo": "2026-12-22"
 },
 "NaPista:02746a83-02eb-4dd9-9850-d1a14588259b": {
 "preco": 37900.0,
@@ -34023,6 +34263,12 @@
 "preco": 46990.0,
 "primeiro": "2026-12-18",
 "titulo": "Fiat Argo 1.0 Drive",
+"ultimo": "2026-12-22"
+},
+"NaPista:d8c8a991-7ab7-47f7-bf9d-1fc7e3cf22e4": {
+"preco": 31900.0,
+"primeiro": "2026-12-22",
+"titulo": "Ford Fiesta 1.6 8v Flex/class 1.6 8v Flex 5p",
 "ultimo": "2026-12-22"
 },
 "NaPista:d901870c-8198-47ca-ba83-74ba6f46c74f": {
